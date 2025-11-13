@@ -1,0 +1,14 @@
+C:\Users\n9854\source\repos\kt13.3\kt13.3\bin\Debug\net8.0\kt13.3.exe
+C:\Users\n9854\source\repos\kt13.3\kt13.3\bin\Debug\net8.0\kt13.3.deps.json
+C:\Users\n9854\source\repos\kt13.3\kt13.3\bin\Debug\net8.0\kt13.3.runtimeconfig.json
+C:\Users\n9854\source\repos\kt13.3\kt13.3\bin\Debug\net8.0\kt13.3.dll
+C:\Users\n9854\source\repos\kt13.3\kt13.3\bin\Debug\net8.0\kt13.3.pdb
+C:\Users\n9854\source\repos\kt13.3\kt13.3\obj\Debug\net8.0\kt13.3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\n9854\source\repos\kt13.3\kt13.3\obj\Debug\net8.0\kt13.3.AssemblyInfoInputs.cache
+C:\Users\n9854\source\repos\kt13.3\kt13.3\obj\Debug\net8.0\kt13.3.AssemblyInfo.cs
+C:\Users\n9854\source\repos\kt13.3\kt13.3\obj\Debug\net8.0\kt13.3.csproj.CoreCompileInputs.cache
+C:\Users\n9854\source\repos\kt13.3\kt13.3\obj\Debug\net8.0\kt13.3.dll
+C:\Users\n9854\source\repos\kt13.3\kt13.3\obj\Debug\net8.0\refint\kt13.3.dll
+C:\Users\n9854\source\repos\kt13.3\kt13.3\obj\Debug\net8.0\kt13.3.pdb
+C:\Users\n9854\source\repos\kt13.3\kt13.3\obj\Debug\net8.0\kt13.3.genruntimeconfig.cache
+C:\Users\n9854\source\repos\kt13.3\kt13.3\obj\Debug\net8.0\ref\kt13.3.dll
